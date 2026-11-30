@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 5 - Campus Club</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">Campus Club</a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#activities">Activities</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#join">Join</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about" class="hero">
+            <div class="container text-center">
+                <h1>Welcome to Campus Club</h1>
+
+                <p>
+                    Discover new interests, meet new friends,
+                    and become part of our growing community.
+                </p>
+
+                <a href="#join" class="btn btn-join">
+                    Join Us
+                </a>
+            </div>
+        </section>
+
+        <section id="activities" class="activities">
+            <div class="container">
+                <h2 class="text-center mb-4">Our Activities</h2>
+
+                <div class="activity-container">
+
+                    <div class="activity-card">
+                        <h3>Sports Day</h3>
+                        <p>
+                            Enjoy exciting sports activities
+                            and friendly competitions with fellow students.
+                        </p>
+                    </div>
+
+                    <div class="activity-card">
+                        <h3>Community Outreach</h3>
+                        <p>
+                            Participate in meaningful activities
+                            and make a positive impact in the community.
+                        </p>
+                    </div>
+
+                    <div class="activity-card">
+                        <h3>Creative Workshop</h3>
+                        <p>
+                            Explore your creativity, learn new skills,
+                            and share your ideas with others.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="join" class="join-section">
+            <div class="container">
+                <h2 class="text-center mb-4">Join Our Club</h2>
+
+                <form class="join-form">
+
+                    <div class="mb-3">
+                        <label for="name" class="form-label">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                    <button type="submit" class="btn btn-join w-100">
+                        Submit
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Campus Club. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
